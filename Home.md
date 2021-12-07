@@ -1,4 +1,10 @@
+# Source  
+https://opencores.org/projects/nand_controller   
+
 # Documentation
+
+## References and Specs. Rev. 17
+https://opencores.org/usercontent/doc/1467239607
 
 ## Relevant Specifications:
 Avalon Specification:  
