@@ -13,10 +13,10 @@ MT29F256G08CBCBB
 * B - Sync/Async
 
 ### Organization
-- Page size x8: 8640 bytes (8192 + 448 bytes)
-- Block size: 256 pages (2048K + 112K bytes)
+- Page size x8: 8936 bytes (8192 + 744 bytes)
+- Block size: 256 pages (2048K + 186K bytes)
 - Plane size: 2 planes x 2048 blocks per plane
-- Device Size: 256Gb - 16,384 blocks
+- Device size: 256Gb: 16,384 blocks
 
 
 ### Types
