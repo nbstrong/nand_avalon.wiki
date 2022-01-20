@@ -15,7 +15,7 @@ MT29F256G08CBCBB
 ### Organization
 - Page size x8: 8936 bytes (8192 + 744 bytes)
 - Block size: 256 pages (2048K + 186K bytes)
-- Plane size: 2 planes x 2048 blocks per plane
+- Plane size: 2 planes x 2048 blocks per plane (*This seems wrong. May be 8192 blocks per plane for this chip)
 - Device size: 256Gb: 16,384 blocks
 
 
