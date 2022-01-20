@@ -18,6 +18,7 @@ MT29F256G08CBCBB
 - Plane size: 2 planes x 2048 blocks per plane (*This seems wrong. May be 8192 blocks per plane for this chip)
 - Device size: 256Gb: 16,384 blocks
 
+256 Gb = 16384 * 256 * 8936 = 299842404352 / 1024^3 = 279.25 Gibibits
 
 ### Types
 
