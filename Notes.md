@@ -8,7 +8,7 @@ MT29F256G08CBCBB
 * 08 - 8 bit width
 * C - 2-bit per cell
 * B - 1 Die, 1 Chip Enable, 1 R/B
-* C - Voltage range (* uncertain)
+* C - Voltage range VCC: 3.3V (2.7–3.6V), VCCQ: 1.8V (1.7–1.95V)
 * B - Second generation feature set
 * B - Sync/Async
 
