@@ -2,15 +2,15 @@
 
 MT29F256G08CBCBB
 
-MT  - Micron Technology
-29F - NAND Flash Memory
-256G - 256 GB
-08 - 8 bit width
-C - 2-bit per cell
-B - 1 Die, 1 Chip Enable, 1 R/B
-C - Voltage range (* uncertain)
-B - Second generation feature set
-B - Sync/Async
+* MT  - Micron Technology
+* 29F - NAND Flash Memory
+* 256G - 256 GB
+* 08 - 8 bit width
+* C - 2-bit per cell
+* B - 1 Die, 1 Chip Enable, 1 R/B
+* C - Voltage range (* uncertain)
+* B - Second generation feature set
+* B - Sync/Async
 
 ### Types
 
