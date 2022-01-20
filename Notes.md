@@ -20,6 +20,14 @@ MT29F256G08CBCBB
 
 256 Gb = 16384 * 256 * 8936 = 299842404352 / 1024^3 = 279.25 Gibibits
 
+### Addressing
+
+    Address Bits	Size	
+    Columns	14	16384	*Half of this is invalid
+    Pages	8	256	
+    Block	12	4096
+
+
 ### Types
 
     type page_t         is array (0 to 8628) of std_logic_vector(7 downto 0);
