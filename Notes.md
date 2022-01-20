@@ -12,6 +12,7 @@ MT29F256G08CBCBB
 * B - Second generation feature set
 * B - Sync/Async
 
+### Organization
 - Page size x8: 8640 bytes (8192 + 448 bytes)
 - Block size: 256 pages (2048K + 112K bytes)
 - Plane size: 2 planes x 2048 blocks per plane
