@@ -1,4 +1,4 @@
-Types
+### Types
 
     type page_t         is array (0 to 8628) of std_logic_vector(7 downto 0);
     type param_page_t   is array (0 to  255) of std_logic_vector(7 downto 0);
