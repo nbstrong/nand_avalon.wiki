@@ -13,19 +13,19 @@ MT29F256G08CBCBB
 * B - Sync/Async
 
 ### Organization
-- Page size x8: 8936 bytes (8192 + 744 bytes)
-- Block size: 256 pages (2048K + 186K bytes)
-- Plane size: 2 planes x 2048 blocks per plane (*This seems wrong. May be 8192 blocks per plane for this chip)
-- Device size: 256Gb: 16,384 blocks
+- Page size x8: 18592 bytes (16384 + 2208 bytes)
+- Block size: 1024 pages (16384K + 2208K bytes)
+- Plane size: 4 planes x 548 blocks per plane
+- Device size: 256Gb: 2192 blocks
 
 16384 * 256 * 8936 = 299842404352 / 1024^3 = 279.25 Gibibits = 256 Gb?
 
 ### Addressing
 
     Address Bits	Size	
-    Columns	14	16384	*Half of this is invalid
-    Pages	8	256	
-    Block	12	4096
+    Columns	15	32768	0x0 - 0x489F, 0x48A0-0x8FFF invalid
+    Pages	10	1024	
+    Block	12	4096    2192-4095 invalid
 
 
 ### Types
