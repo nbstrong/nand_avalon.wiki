@@ -23,9 +23,9 @@ MT29F256G08CBCBB
 ### Addressing
 
     Address Bits	Size	
-    Columns	15	32768	0 - 18591, 18592-36863 invalid
-    Pages	10	1024	
-    Block	12	4096    0 - 2191, 2192-4095 invalid
+    Columns	15	32768	0 - 18591, 18592-32767 invalid ----- 0 - 0x489F, 0x48A0 - 0x7FFF invalid
+    Pages	10	1024	0 - 1023 ----- 0 - 0x3FF
+    Block	12	4096    0 - 2191, 2192-4095 invalid ----- 0 - 0x88F, 0x890 - 0xFFF invalid
 
 
 ### Types
