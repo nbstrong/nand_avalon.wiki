@@ -1,4 +1,4 @@
-Measured the time to perform page program against pages 1-10
+Measured the time to perform page program against pages 1-10 through software using the ARM private timer.
 
 SW Cycles: 107052191 SW Time: 5.352610E-01 sec
 
