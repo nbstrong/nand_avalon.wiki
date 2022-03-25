@@ -22,3 +22,9 @@ SW Cycles: 107052132 SW Time: 5.352606E-01 sec
 
 Average: 
 107052187.6 cycles
+
+Initial recording via the extension modules counter of the same access:
+![image](https://user-images.githubusercontent.com/13934837/160064974-0c2715ce-1b90-4e95-8137-9c98833d871b.png)
+
+
+The fact that they are all the same is concerning.
